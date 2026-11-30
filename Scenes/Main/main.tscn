@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://bbbq5le6nvxqu"]
+
+[ext_resource type="PackedScene" uid="uid://b0q5p7k487svf" path="res://Assets/Environment/TreeTest.glb" id="1_1r6ip"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_o0khs"]
+size = Vector2(30, 30)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lpn7y"]
+albedo_color = Color(0.36975494, 0.42213935, 0.31558162, 1)
+normal_enabled = true
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_amr5s"]
+sky_top_color = Color(0.43137255, 0.47843137, 0.4862745, 1)
+sky_horizon_color = Color(0.6901961, 0.7058824, 0.68235296, 1)
+ground_bottom_color = Color(0.6901961, 0.7058824, 0.68235296, 1)
+ground_horizon_color = Color(0.3372549, 0.34117648, 0.28627452, 1)
+sun_angle_max = 70.0
+sun_curve = 0.08
+energy_multiplier = 0.35
+
+[sub_resource type="Sky" id="Sky_xu6ay"]
+sky_material = SubResource("ProceduralSkyMaterial_amr5s")
+
+[sub_resource type="Environment" id="Environment_0tug0"]
+background_mode = 2
+sky = SubResource("Sky_xu6ay")
+
+[node name="Main" type="Node3D" unique_id=2062931133]
+
+[node name="Environment" type="Node3D" parent="." unique_id=1141005164]
+
+[node name="Terrain" type="Node3D" parent="Environment" unique_id=1394597768]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Environment/Terrain" unique_id=673912364]
+mesh = SubResource("PlaneMesh_o0khs")
+surface_material_override/0 = SubResource("StandardMaterial3D_lpn7y")
+
+[node name="Vegetation" type="Node3D" parent="Environment" unique_id=3976269]
+
+[node name="TreeTest" parent="Environment/Vegetation" unique_id=768172671 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(1, 0, 0, 0, 0.84517133, 0, 0, 0, 1, 5.9444427, 0, 1.5712824)
+
+[node name="TreeTest2" parent="Environment/Vegetation" unique_id=103489194 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(1, 0, 0, 0, 0.8750733, 0, 0, 0, 1, 2.2173893, 0, 8.478207)
+
+[node name="TreeTest3" parent="Environment/Vegetation" unique_id=844017640 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.72093, 0, -2.9891996)
+
+[node name="TreeTest4" parent="Environment/Vegetation" unique_id=1960780330 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(0.9816138, -0.072654545, -0.17056945, 0.08991055, 0.84445214, 0.01724248, 0.16837591, -0.027358137, 0.9851948, -5.986727, 0, 2.7241926)
+
+[node name="TreeTest5" parent="Environment/Vegetation" unique_id=1859327998 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(1, 0, 0, 0, 1.0725129, 0, 0, 0, 1, -2.3047357, 0, 7.691246)
+
+[node name="TreeTest6" parent="Environment/Vegetation" unique_id=612290785 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9427233, 0, -6.184722)
+
+[node name="TreeTest7" parent="Environment/Vegetation" unique_id=1855668349 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(1, 0, 0, 0, 0.91524494, 0, 0, 0, 1, 0.94400597, 0, -8.971737)
+
+[node name="TreeTest8" parent="Environment/Vegetation" unique_id=620326530 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5006175, 0, 8.708878)
+
+[node name="TreeTest9" parent="Environment/Vegetation" unique_id=717335628 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5794086, 0, 5.418914)
+
+[node name="TreeTest10" parent="Environment/Vegetation" unique_id=62230610 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(1, 0, 0, 0, 0.89497644, 0, 0, 0, 1, -6.357956, 0, -1.832737)
+
+[node name="TreeTest11" parent="Environment/Vegetation" unique_id=1616383753 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(0.9553554, 0, -0.29545906, 0, 0.9289186, 0, 0.29545906, 0, 0.9553554, -2.3800402, 0, -4.497491)
+
+[node name="TreeTest12" parent="Environment/Vegetation" unique_id=1753804201 instance=ExtResource("1_1r6ip")]
+transform = Transform3D(0.99986625, -0.016352028, 9.155483e-18, 0.016328143, 0.99840575, 0.07128851, -0.0008834871, -0.054021977, 1.3175169, 3.2197685, 0, -3.6831326)
+
+[node name="Props" type="Node3D" parent="Environment" unique_id=332570143]
+
+[node name="Characters" type="Node3D" parent="." unique_id=2084242642]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2042345833]
+transform = Transform3D(0.81915206, -0.4698463, 0.32898992, 0, 0.5735764, 0.819152, -0.57357645, -0.67101, 0.4698463, 0, 0, 0)
+light_color = Color(0.8627451, 0.88235295, 0.8784314, 1)
+light_energy = 0.7
+shadow_enabled = true
+shadow_blur = 2.5
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1758026782]
+transform = Transform3D(0.70710677, -0.45451945, 0.5416752, 0, 0.76604444, 0.6427876, -0.70710677, -0.45451945, 0.5416752, 12, 14, 12)
+projection = 1
+current = true
+size = 16.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=284437348]
+environment = SubResource("Environment_0tug0")
